@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<!-- SEO: Using lang="en" for English content to help search engines understand the page language -->
+
+<head>
+  <meta charset="UTF-8">
+  <!-- SEO: UTF-8 charset ensures proper rendering of special characters -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- SEO: Viewport meta tag ensures mobile responsiveness, crucial for SEO as Google prioritizes mobile-friendly sites -->
+  <meta name="description" content="AutoRentals - Rent luxury supercars for your next adventure. Experience Ferrari, Lamborghini, and Porsche rentals with premium service.">
+  <!-- SEO: Meta description summarizes page content with primary keywords "luxury supercars", "Ferrari", "Lamborghini", "Porsche" to improve click-through rates in search results -->
+  <meta name="keywords" content="supercar rental, luxury car hire, Ferrari rental, Lamborghini rental, Porsche rental, car rentals Dublin">
+  <!-- SEO: Keywords include long-tail phrases like "Ferrari rental" targeting specific user searches, aligned with target audience of luxury car enthusiasts -->
+  <title>AutoRentals - Luxury Supercar Rentals | Ferrari Lamborghini Porsche Hire</title>
+  <!-- SEO: Title includes primary keyword "Luxury Supercar Rentals" and secondary keywords "Ferrari Lamborghini Porsche Hire" for better search ranking, under 60 characters -->
+  <link rel="stylesheet" href="../CSS/styles.css"> <!-- Path to CSS file -->
+  <!-- SEO: For monitoring performance, integrate Google Analytics and Google Search Console. GA tracks user behavior, GSC monitors indexing and search queries -->
+</head>
+
+<body>
+
+  <header>
+    <nav>
+      <ul>
+        <li><a href="index.html" class="active">Home</a></li>
+        <!-- SEO: Internal link to home page for navigation -->
+        <li><a href="../pages/cars.html">Cars</a></li>
+        <!-- SEO: Internal link to cars page with keyword "Cars" for site structure -->
+        <li><a href="../pages/contact.html">Contact</a></li>
+        <!-- SEO: Internal link to contact page to guide users to booking -->
+        <li><a href="../pages/about.html">About Us</a></li>
+        <!-- SEO: Internal link to about page for brand trust -->
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-text">
+      <img class="logo-hero" src="../Assets/Images/AutoRentals.png" alt="AutoRentals luxury supercar rental logo">
+      <!-- SEO: Alt text includes keywords "luxury supercar rental" for image SEO and accessibility -->
+      <h1>Drive Your Dream Car</h1>
+      <!-- SEO: H1 tag is the main heading with keyword "Drive Your Dream Car" relevant to luxury car rental services -->
+      <p>Experience luxury and power with our exclusive fleet of supercars.</p>
+      <a href="../pages/cars.html" class="cta-button">Explore Our Cars</a>
+    </div>
+  </section>
+
+  <!-- Add this where you want the carousel to appear (e.g., in the hero section or below it) -->
+
+  <div class="carousel-container">
+    <!-- Image Display -->
+    <img id="carousel-image" src="../Assets/Images/ferrari.jpg" alt="Luxury Ferrari supercar rental vehicle">
+    <!-- SEO: Alt text describes the image with keywords "Luxury Ferrari supercar rental" for better image search ranking -->
+    
+    <!-- Previous Button -->
+    <button id="prev-btn" onclick="prevImage()">&#10094;</button>
+    
+    <!-- Next Button -->
+    <button id="next-btn" onclick="nextImage()">&#10095;</button>
+  </div>
+
+  <!-- Features Section -->
+  <section class="features">
+    <div class="feature">
+      <h2>Exclusive Fleet</h2>
+      <!-- SEO: H2 for section heading "Exclusive Fleet" uses keyword "Fleet" relevant to car rental inventory -->
+      <p>Choose from a wide range of premium supercars.</p>
+      <!-- SEO: Content optimized with "premium supercars" keyword -->
+    </div>
+    <div class="feature">
+      <h2>Easy Booking</h2>
+      <!-- SEO: H2 "Easy Booking" targets user intent for simple rental process -->
+      <p>Book your car in just a few clicks, whenever you want.</p>
+    </div>
+    <div class="feature">
+      <h2>24/7 Support</h2>
+      <!-- SEO: H2 "24/7 Support" emphasizes customer service availability -->
+      <p>Our customer support is always ready to assist you.</p>
+    </div>
+  </section>
+
+  <!-- Testimonials Section -->
+  <section class="testimonials">
+    <h2>What Our Customers Say</h2>
+    <!-- SEO: H2 for testimonials section to structure content hierarchy -->
+    <p>"AutoRentals made my dream of driving a Ferrari come true! Highly recommend!" - Conor Sherry</p>
+    <p>"Easy booking, great cars, and friendly support!" - Albert Edet</p>
+  </section>
+
+  <!-- Footer Section -->
+  <footer>
+    <div class="footer-brand">
+      <img class="logo-footer" src="../Assets/Images/AutoRentals.png" alt="AutoRentals Logo">
+      <p>&copy; 2026 AutoRentals. All Rights Reserved.</p>
+    </div>
+    <div class="social-media">
+      <a href="https://facebook.com" target="_blank">Facebook</a>
+      <a href="https://instagram.com" target="_blank">Instagram</a>
+    </div>
+  </footer>
+
+  <script src="../JS/script.js"></script> <!-- Path to JS file -->
+</body>
+
+</html>

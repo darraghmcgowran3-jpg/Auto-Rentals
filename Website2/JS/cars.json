@@ -1,0 +1,20 @@
+[
+  {
+    "name": "Ferrari 488",
+    "price": "$1000/day",
+    "image": "ferrari.jpg",
+    "link": "car-details.html?id=ferrari"
+  },
+  {
+    "name": "Lamborghini Aventador",
+    "price": "$1200/day",
+    "image": "lamborghini.jpg",
+    "link": "car-details.html?id=lamborghini"
+  },
+  {
+    "name": "Porsche 911",
+    "price": "$900/day",
+    "image": "porsche.jpg",
+    "link": "car-details.html?id=porsche"
+  }
+]
